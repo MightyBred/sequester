@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sequester</title>
+  <meta name="description" content="Sequester the jury: one juror in every row, column and wing, and no two touching. A daily logic puzzle.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20100%20100%27%3E%3Ctext%20y%3D%27.9em%27%20font-size%3D%2790%27%3E%F0%9F%9B%8F%EF%B8%8F%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+  <main id="app"></main>
+  <section id="result" hidden style="text-align:center"></section>
+  <dialog id="dlg" tabindex="-1" autofocus>
+    <div class="dlg-head"><h2 id="dlg-title"></h2><button id="dlg-close" class="link">Close</button></div>
+    <div id="dlg-body"></div>
+  </dialog>
+  <div id="toast" role="status"></div>
+  <noscript><p>This game needs JavaScript to run.</p></noscript>
+  <script src="kit.js?v=1"></script>
+  <script src="puzzle.js?v=1"></script>
+  <script src="game.js?v=1"></script>
+</body>
+</html>
